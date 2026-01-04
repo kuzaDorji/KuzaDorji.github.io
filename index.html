@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dice Roller</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin-top: 100px;
+    }
+    .dice {
+      font-size: 100px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background-color: #4CAF50;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎲 Dice Rolling Website</h1>
+  <div class="dice" id="dice">⚀</div>
+  <br><br>
+  <button onclick="rollDice()">Roll Dice</button>
+
+  <script>
+    function rollDice() {
+      var faces = ["⚀","⚁","⚂","⚃","⚄","⚅"];
+      var number = Math.floor(Math.random() * 6);
+      document.getElementById("dice").innerHTML = faces[number];
+    }
+  </script>
+
+</body>
+</html>
